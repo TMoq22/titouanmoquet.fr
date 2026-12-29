@@ -100,6 +100,19 @@ Les avis de droit d'auteur et les textes de licence d'origine restent applicable
 Consultez le répertoire `THIRD_PARTY_LICENSES/` pour plus d'informations.
 ---
 
+### Utilisation de l'IA
+
+Des outils d'intelligence artificielle générative ont été utilisés dans le cadre du développement de ce projet.
+
+Ils interviennent notamment dans la génération de documentation (dont ce README), l'aide au débogage ainsi que l'assistance à la rédaction de code.
+
+Toute modification générée ou suggérée par une IA fait systématiquement l'objet d'une relecture et d'une vérification avant d'être intégrée au projet (commit).
+
+Lorsqu'une intelligence artificielle a contribué à une modification, son utilisation est mentionnée dans le message de commit selon le format suivant :
+
+`typecommit: message commit - assisted by <nom-modèle>`
+
+
 ## English Version
 
 Personal portfolio built with vanilla PHP using a custom MVC (Model-View-Controller) architecture, zero external frameworks, an SQLite database, and a containerized Docker environment.
@@ -194,3 +207,15 @@ This project uses third-party libraries and components that may be distributed u
 Their original copyright notices and license texts remain applicable.
 
 See the `THIRD_PARTY_LICENSES/` directory for more information.
+
+### Use of AI
+
+Generative artificial intelligence tools have been used in the development of this project.
+
+They have been employed for tasks such as generating documentation (including this README), assisting with debugging, and helping to write code.
+
+Any modification generated or suggested by an AI is systematically reviewed and verified before being integrated into the project (committed).
+
+When an artificial intelligence has contributed to a change, its use is noted in the commit message using the following format:
+
+`commit-type: commit-message - assisted by <model-name>`
