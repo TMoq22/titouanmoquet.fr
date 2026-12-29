@@ -159,3 +159,7 @@ h4 {
     padding: 1rem;
     border: 2px solid var(--muted-color);
 }
+
+[id] {
+    scroll-margin-top: $navHeight;
+}
