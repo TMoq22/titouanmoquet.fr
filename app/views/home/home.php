@@ -19,7 +19,7 @@
         </div>
     </div>
 
-    <section class="home-skills">
+    <section class="home-skills" id="my-skills">
         <h2>Ce que je maitrise :</h2>
         <div class="skills-container">
             <article class="category">

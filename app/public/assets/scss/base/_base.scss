@@ -88,7 +88,7 @@ main {
     }
 
     @include respond-to('tablet') {
-        margin: $space-md $space-md  !important;
+        margin: $space-md $space-md !important;
     }
 }
 
@@ -152,4 +152,10 @@ h4 {
 
 .loader.hide {
     animation: wipeUp 0.3s ease forwards;
+}
+
+.no-script {
+    margin: 1rem;
+    padding: 1rem;
+    border: 2px solid var(--muted-color);
 }

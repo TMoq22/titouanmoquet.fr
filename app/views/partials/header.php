@@ -3,9 +3,9 @@
         <div class="logo"><a href="/" class="link">Titouan Moquet</a></div>
         <ul class="nav-links">
             <li><a href="/projets" class="link">Projets</a></li>
-            <li><a href="/#competences" class="link">Compétences</a></li>
+            <li><a href="/#my-skills" class="link">Compétences</a></li>
             <li><a href="/a-propos" class="link">A propos</a></li>
-            <li><a href="" class="link" target="_blank">Mon CV</a></li>
+            <li><a href="/assets/misc/Titouan-Moquet-cv.pdf" class="link" target="_blank">Mon CV</a></li>
         </ul>
         <button type="button" class="btn burger-menu" aria-label="Ouvrir le menu" aria-expanded="false">
             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
