@@ -13,11 +13,10 @@ $router = new Router();
 $router->get('/', fn() => (new PageController($pdo))->home());
 $router->get('/a-propos', fn() => (new PageController($pdo))->about());
 $router->get('/mentions-legales', fn() => (new PageController($pdo))->legal());
+$router->get('/404', fn() => (new PageController($pdo))->error());
 
-// Tes autres routes (ex: Projets)
+// Projets
 $router->get('/projets', fn() => (new ProjectController($pdo))->index());
 $router->get('/projets/{slug}', fn($slug) => (new ProjectController($pdo))->details($slug));
 
 $router->dispatch($_SERVER['REQUEST_METHOD'], $_SERVER['REQUEST_URI']);
-
-//$router->dispatch($_SERVER['REQUEST_METHOD'], $_SERVER['REQUEST_URI']);

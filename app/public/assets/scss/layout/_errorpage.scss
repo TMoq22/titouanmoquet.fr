@@ -1,3 +1,111 @@
-//  layout/_404.scss
-
+@use '../abstracts/_variables' as *;
 @use '../abstracts/_mixins' as *;
+
+.error-page {
+    @include dot-background();
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    
+
+    .error-page__panel {
+        margin: 0;
+        position: relative;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        align-items: center;
+        gap: clamp(2rem, 6vw, 5rem);
+        box-sizing: border-box;
+    
+        padding: clamp(2rem, 6vw, 5rem);
+        overflow: hidden;
+        background: none;
+    }
+
+    .error-page__visual {
+        position: relative;
+        display: grid;
+        min-height: 260px;
+        place-items: center;
+    }
+
+    .error-page__code {
+        position: relative;
+        color: $linkColor;
+        font-size: clamp(8rem, 19vw, 15rem);
+        font-weight: 700;
+        letter-spacing: -0.10em;
+        line-height: 0.8;
+    }
+
+    .error-page__stamp {
+        position: absolute;
+        right: 0;
+        bottom: 1.5rem;
+        padding: 0.45rem 0.75rem;
+        border: $borderMain;
+        background-color: $bgColor;
+        color: $mutedColor;
+        font-size: 0.7rem;
+        font-weight: 600;
+        letter-spacing: 0.14em;
+        transform: rotate(-8deg);
+    }
+
+    .error-page__eyebrow {
+        margin-bottom: $space-sm;
+        color: $linkColor;
+        font-size: 0.78rem;
+        font-weight: 600;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+    }
+
+    .error-page__content h1 {
+        max-width: 9ch;
+        font-size: clamp(2.25rem, 5vw, 4rem);
+        letter-spacing: -0.05em;
+        line-height: 1;
+    }
+
+    .error-page__content>p {
+        max-width: 34ch;
+        margin-bottom: $space-md;
+        color: $mutedColor;
+        line-height: 1.6;
+    }
+
+    @include respond-to('tablet') {
+        .error-page__panel {
+            gap: $space-lg;
+            padding: $space-lg;
+        }
+
+        .error-page__visual {
+            min-height: 220px;
+        }
+    }
+
+    @include respond-to('mobile') {
+        .error-page__panel {
+            grid-template-columns: 1fr;
+            gap: $space-md;
+            padding: $space-md;
+        }
+
+        .error-page__visual {
+            min-height: 170px;
+        }
+
+        .error-page__code {
+            font-size: clamp(7rem, 35vw, 11rem);
+        }
+
+        .error-page__stamp {
+            right: 8%;
+            bottom: 0.5rem;
+        }
+    }
+
+}
