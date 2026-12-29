@@ -85,10 +85,19 @@ docker compose exec web php database/init.php
 
 ### Licence
 
-Ce projet est sous licence <...>. Voir le fichier LICENSE pour plus de détails.
+Ce projet est sous licence GNU General Public License v3.0 uniquement (GPL-3.0-only).
 
-La librairie javascript [Lenis](https://github.com/darkroomengineering/lenis) est fourni avec la licence MIT consulez la Licence présent sur le [Github](https://github.com/darkroomengineering/lenis/blob/88a1932a751e7e337e2c60e8abc1017afce86197/LICENSE) pour plus de détail.
+Vous êtes libre d'utiliser, d'étudier, de modifier et de redistribuer le code source conformément aux termes de cette licence.
 
+Consultez le fichier [LICENSE](./LICENSE) pour prendre connaissance du texte intégral de la licence.
+
+### Dépendances tierces
+
+Ce projet utilise des bibliothèques et des composants tiers qui peuvent être distribués sous des licences différentes, notamment la licence MIT.
+
+Les avis de droit d'auteur et les textes de licence d'origine restent applicables.
+
+Consultez le répertoire `THIRD_PARTY_LICENSES/` pour plus d'informations.
 ---
 
 ## English Version
@@ -172,6 +181,16 @@ docker compose exec web php database/init.php
 
 ### License
 
-This project is licensed under the <...> License. See the LICENSE file for details.
+This project is licensed under the GNU General Public License v3.0 only (GPL-3.0-only).
 
-The [Lenis](https://github.com/darkroomengineering/lenis) JavaScript library is provided under the MIT License; please consult the license available on [Github](https://github.com/darkroomengineering/lenis/blob/88a1932a751e7e337e2c60e8abc1017afce86197/LICENSE) for further details.
+You are free to use, study, modify, and redistribute the source code under the terms of this license.
+
+See the [LICENSE](./LICENSE) file for the full license text.
+
+### Third-party dependencies
+
+This project uses third-party libraries and components that may be distributed under different licenses, including MIT.
+
+Their original copyright notices and license texts remain applicable.
+
+See the `THIRD_PARTY_LICENSES/` directory for more information.

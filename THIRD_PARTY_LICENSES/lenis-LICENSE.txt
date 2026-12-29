@@ -1,5 +1,3 @@
-# LENIS 
-
 The MIT License
 
 Copyright (c) 2024 darkroom.engineering
