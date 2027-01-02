@@ -51,9 +51,9 @@
         }
 
         @include respond-to('tablet') {
-            section {
-                margin: $space-md;
-            }
+            // section {
+            //     margin: $space-md;
+            // }
 
             .page-title {
                 margin-left: $space-md;

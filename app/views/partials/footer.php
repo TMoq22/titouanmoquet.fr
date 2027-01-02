@@ -1,7 +1,7 @@
 <?php
 $currentYear = date('Y');
 ?>
-
+<div role="separator" aria-label="Séparateur de section" class="separator"></div>
 <footer class="site-footer">
     <div class="footer-top">
         <div class="footer-cta">

@@ -32,7 +32,7 @@
     @include dot-background();
 
     section {
-        margin: 0 $space-xl $space-lg;
+        //margin: 0 $space-xl $space-lg;
         border: $borderLarger;
 
         a:not(.btn) {

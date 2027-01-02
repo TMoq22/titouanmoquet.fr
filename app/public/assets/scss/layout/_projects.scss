@@ -20,7 +20,7 @@ $imageCardSize: 30rem;
 
         .projects-container {
             padding: clamp(1rem, 2vw, 1.5rem) 0 0;
-            margin: 0 0 $space-xl;
+            margin: 0 ;
         }
 
         .project-card {
@@ -31,9 +31,9 @@ $imageCardSize: 30rem;
             border-bottom: none;
             position: relative;
 
-            &:last-child {
-                border-bottom: $borderMain;
-            }
+            // &:last-child {
+            //     border-bottom: $borderMain;
+            // }
 
             @include respond-to('tablet') {
                 padding: $space-md;
@@ -114,7 +114,7 @@ $imageCardSize: 30rem;
 
         .project-detail {
             padding: 0;
-            margin: 0 0 $space-xl;
+            margin: 0;
         }
 
         .project-detail__header {
@@ -205,7 +205,8 @@ $imageCardSize: 30rem;
 
 
         .project-gallery {
-            margin-bottom: $space-lg;
+            //margin-bottom: $space-lg;
+            border: none;
             outline: none;
 
             &:focus-visible {

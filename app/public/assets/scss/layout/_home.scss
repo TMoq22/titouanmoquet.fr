@@ -56,7 +56,7 @@ $heroContentHeight: calc($bodyHeight - $heroSubHeight - 4rem);
 .home {
     @include dot-background();
 
-    padding-bottom: 5rem;
+    //padding-bottom: 5rem;
 
     section {
         position: relative;
@@ -107,8 +107,8 @@ $heroContentHeight: calc($bodyHeight - $heroSubHeight - 4rem);
 
     &-skills {
         padding: 0;
-        margin-top: 5rem;
-        margin-bottom: 5rem;
+        //margin-top: 5rem;
+        //margin-bottom: 5rem;
 
         h2 {
             margin: clamp(1rem, 2vw, 1.5rem);

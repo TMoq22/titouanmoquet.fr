@@ -19,6 +19,7 @@
         </div>
     </div>
 
+    <div role="separator" aria-label="Séparateur de section" class="separator"></div>
     <section class="home-skills" id="my-skills">
         <h2>Ce que je maitrise :</h2>
         <div class="skills-container">
@@ -130,7 +131,7 @@
         </div>
 
     </section>
-
+    <div role="separator" aria-label="Séparateur de section" class="separator"></div>
     <section class="home-contact" id="contact">
         <h2>Contacts & liens</h2>
         <p class="contact-intro">Vous souhaitez me contacter ?</p>
